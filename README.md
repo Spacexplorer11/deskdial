@@ -30,17 +30,13 @@ It has only been tested on an M1 MacBook Air with a Dell S2725QS.
 
 ## Install with Homebrew
 
-Homebrew builds DeskDial on your Mac, so you still need Xcode.
-
 ```sh
 brew tap spacexplorer11/deskdial https://github.com/Spacexplorer11/deskdial
-brew trust --formula spacexplorer11/deskdial/deskdial
-brew install deskdial
-cp -R "$(brew --prefix deskdial)/DeskDial.app" /Applications/
-open /Applications/DeskDial.app
+brew install spacexplorer11/deskdial/deskdial
+deskdial-install
 ```
 
-macOS may ask for DeskDial's permissions again after an upgrade.
+`deskdial-install` builds DeskDial on your Mac, so you still need Xcode, and puts it in Applications. Run it again after each `brew upgrade`.
 
 ## Build it yourself
 
