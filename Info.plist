@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>DeskDial</string>
+	<key>CFBundleIconFile</key>
+	<string>DeskDial</string>
+	<key>CFBundleIconName</key>
+	<string>DeskDial</string>
+	<key>CFBundleIdentifier</key>
+	<string>singh.akaalroop.deskdial</string>
+	<key>CFBundleName</key>
+	<string>DeskDial</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>27.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>DeskDial turns your monitor's sound up and down before it leaves the Mac. Nothing is saved or sent anywhere.</string>
+</dict>
+</plist>
