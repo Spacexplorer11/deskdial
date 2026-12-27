@@ -28,15 +28,29 @@ DeskDial was vibecoded: [Amp](https://ampcode.com), running Claude, wrote all th
 
 It has only been tested on an M1 MacBook Air with a Dell S2725QS.
 
-## Build
+## Install with Homebrew
 
-There is no download yet. `build.sh` signs the app with an Apple Development certificate, which you can create with a free Apple ID in Xcode's account settings.
+Homebrew builds DeskDial on your Mac, so you still need Xcode.
+
+```sh
+brew tap spacexplorer11/deskdial https://github.com/Spacexplorer11/deskdial
+brew trust --formula spacexplorer11/deskdial/deskdial
+brew install deskdial
+cp -R "$(brew --prefix deskdial)/DeskDial.app" /Applications/
+open /Applications/DeskDial.app
+```
+
+macOS may ask for DeskDial's permissions again after an upgrade.
+
+## Build it yourself
 
 ```sh
 ./build.sh
 mv build/DeskDial.app /Applications/
 open /Applications/DeskDial.app
 ```
+
+`build.sh` signs with your Apple Development certificate if you have one, which lets macOS remember DeskDial's permissions between builds. You can create one with a free Apple ID in Xcode's account settings.
 
 ## Permissions
 
